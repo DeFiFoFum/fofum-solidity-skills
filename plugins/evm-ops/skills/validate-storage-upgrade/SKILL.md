@@ -1,6 +1,6 @@
 ---
 name: validate-storage-upgrade
-description: Validate Solidity upgradeable contract storage layouts for upgrade safety using Forge. Use when checking if a contract upgrade is storage-safe, comparing before/after storage layouts, validating proxy upgrade compatibility, or when user mentions storage slots, upgrade safety, storage collision, or __gap arrays.
+description: Validate Solidity upgradeable contract storage layouts for upgrade safety using Forge. Use when checking if a contract upgrade is storage-safe, comparing before/after storage layouts, validating proxy upgrade compatibility, or when user mentions storage slots, upgrade safety, storage collision, or __gap arrays. For the reasoning behind the rules (gap math with packing, ERC-7201 namespaces, inheritance order) plus initializer locks and the upgrade call path, use `upgrade-verification`.
 ---
 
 # Validate Storage Upgrade

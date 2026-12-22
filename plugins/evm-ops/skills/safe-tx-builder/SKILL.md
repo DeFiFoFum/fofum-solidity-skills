@@ -1,6 +1,6 @@
 ---
 name: safe-tx-builder
-description: Generate Gnosis Safe Transaction Builder JSON files for proxy upgrades and multi-sig operations. Use when the user needs to create Safe upgrade transactions, batch multi-sig transactions, generate Safe TX JSON for import into the Safe UI, or prepare proxy upgrade batches.
+description: Generate Gnosis Safe Transaction Builder JSON files for proxy upgrades and multi-sig operations. Use when the user needs to create Safe upgrade transactions, batch multi-sig transactions, generate Safe TX JSON for import into the Safe UI, or prepare proxy upgrade batches. Do NOT use to prove a batch before signing (safeTxHash check, fork execution with impersonated owners, owner changes, GS error codes): use `safe-batch-ops`.
 ---
 
 # Safe TX Builder
