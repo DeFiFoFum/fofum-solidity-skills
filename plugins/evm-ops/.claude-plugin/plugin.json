@@ -1,7 +1,7 @@
 {
   "name": "evm-ops",
-  "version": "0.1.0",
-  "description": "EVM smart contract operations toolkit: fetch verified source, generate upgrade diffs, validate storage layouts, build Safe transactions, and simulate on Tenderly. Includes TypeScript tools runnable with Bun.",
+  "version": "0.2.0",
+  "description": "EVM smart contract operations toolkit: fetch verified source, generate upgrade diffs, validate storage layouts, build and prove Safe transactions, verify upgrades, prove deployed bytecode, and audit on-chain access control. Includes Bun-runnable TypeScript tools and small cast-based scripts.",
   "author": {
     "name": "DeFiFoFum"
   },
@@ -18,7 +18,12 @@
     "etherscan",
     "foundry",
     "proxy",
-    "storage-layout"
+    "storage-layout",
+    "sourcify",
+    "bytecode",
+    "access-control",
+    "multisig",
+    "anvil"
   ],
   "commands": "./commands/"
 }

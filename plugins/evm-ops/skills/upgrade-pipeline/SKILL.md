@@ -1,6 +1,6 @@
 ---
 name: upgrade-pipeline
-description: Orchestrate a full proxy contract upgrade workflow end-to-end. Use when doing a proxy upgrade, preparing upgrade artifacts for multi-sig review, running the full upgrade workflow, generating diffs and validating storage before an upgrade, building Safe transaction batches, simulating upgrades on Tenderly, or when user mentions upgrade pipeline, proxy upgrade workflow, or preparing an upgrade.
+description: Orchestrate a full proxy contract upgrade workflow end-to-end. Use when doing a proxy upgrade, preparing upgrade artifacts for multi-sig review, running the full upgrade workflow, generating diffs and validating storage before an upgrade, building Safe transaction batches, simulating upgrades on Tenderly, or when user mentions upgrade pipeline, proxy upgrade workflow, or preparing an upgrade. For implementation bytecode against a tagged commit, initializer locks and the admin chain, use `upgrade-verification`; for the Safe hash and fork proof, use `safe-batch-ops`.
 argument-hint: "[--chain <chain>] [--proxy-admin <addr>] [--safe <addr>] [--output <dir>] ContractName:oldAddr:newAddr ..."
 ---
 
